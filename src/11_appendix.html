@@ -1,0 +1,116 @@
+<section class="chapter" id="appendix">
+  <div class="chapter-head">
+    <span class="pagemark">@@appendix@@</span>
+    <div class="bigno">09</div>
+    <div class="cno">附录　<span>APPENDIX</span></div>
+    <h1>公式、年表与延伸阅读</h1>
+    <div class="deck">如果你读到这里，还想再往里走一步，这一页是给你的地图。</div>
+  </div>
+
+  <h2><span class="num">A.1</span>符号表</h2>
+
+  <table class="symbol-table">
+    <caption>表 A.1　本书常用符号</caption>
+    <colgroup><col class="c1"><col class="c2"></colgroup>
+    <thead><tr><th>符号</th><th>含义</th></tr></thead>
+    <tbody>
+      <tr><td>$\zeta(s)$</td><td>黎曼 ζ 函数；$\Re(s)>1$ 时由 $\sum n^{-s}$ 定义，再解析延拓到整个复平面（$s=1$ 除外）。</td></tr>
+      <tr><td>$\pi(x)$</td><td>不超过 $x$ 的质数个数。</td></tr>
+      <tr><td>$\operatorname{Li}(x)$</td><td>对数积分 $\int_2^x dt/\ln t$。</td></tr>
+      <tr><td>$\psi(x)$</td><td>切比雪夫函数 $\sum_{p^k\le x}\ln p$，也等于 $\ln\operatorname{lcm}(1,\dots,\lfloor x\rfloor)$。</td></tr>
+      <tr><td>$\Lambda(n)$</td><td>冯·曼戈尔特函数；$n=p^k$ 时为 $\ln p$，否则为 0。</td></tr>
+      <tr><td>$\Gamma(s)$</td><td>伽马函数，阶乘在复平面上的推广。</td></tr>
+      <tr><td>$\rho=\beta+i\gamma$</td><td>ζ 函数的非平凡零点；黎曼猜想说 $\beta=\dfrac12$。</td></tr>
+      <tr><td>$\Re(s),\ \Im(s)$</td><td>复数 $s$ 的实部与虚部。</td></tr>
+      <tr><td>$f(x)=O(g(x))$</td><td>存在常数 $C$，使得 $|f(x)|\le C|g(x)|$（$x$ 足够大时）。</td></tr>
+      <tr><td>$f(x)\sim g(x)$</td><td>$\lim_{x\to\infty}f(x)/g(x)=1$。</td></tr>
+      <tr><td>$\mu(n)$</td><td>莫比乌斯函数；$1/\zeta(s)=\sum\mu(n)n^{-s}$。</td></tr>
+      <tr><td>$\varphi(n)$</td><td>欧拉函数：不超过 $n$ 且与 $n$ 互质的正整数个数。</td></tr>
+      <tr><td>$d(n),\ \sigma(n)$</td><td>$n$ 的约数个数、约数之和。</td></tr>
+    </tbody>
+  </table>
+
+  <h2><span class="num">A.2</span>黎曼猜想年表</h2>
+
+  <table>
+    <caption>表 A.2　从欧拉到 2026</caption>
+    <thead><tr><th style="width:16%">年份</th><th>事件</th></tr></thead>
+    <tbody>
+      <tr><td>1737</td><td>欧拉写下欧拉乘积，把 ζ 函数与质数连在一起。</td></tr>
+      <tr><td>1792—93</td><td>15 岁的高斯开始研究质数计数，猜测 $\pi(x)\sim x/\ln x$。</td></tr>
+      <tr><td>1808</td><td>勒让德提出经验公式 $x/(\ln x-1.08366)$。</td></tr>
+      <tr><td>1826</td><td>黎曼出生。</td></tr>
+      <tr><td>1859</td><td>黎曼发表 8 页论文，提出黎曼猜想。</td></tr>
+      <tr><td>1896</td><td>阿达马与德拉瓦莱普桑独立证明质数定理。</td></tr>
+      <tr><td>1914</td><td>哈代证明临界线上有无穷多零点；利特尔伍德证明 $\pi(x)-\operatorname{Li}(x)$ 变号无穷多次。</td></tr>
+      <tr><td>1933</td><td>斯奎斯给出第一个“反超点”的上界（Skewes 数）。</td></tr>
+      <tr><td>1942</td><td>塞尔伯格证明临界线上的零点占有正比例。</td></tr>
+      <tr><td>1972</td><td>蒙哥马利发现零点对关联；戴森认出它与 GUE 随机矩阵统计一致。</td></tr>
+      <tr><td>1974 / 1989</td><td>莱文森把比例推到三分之一；康瑞推到五分之二以上。</td></tr>
+      <tr><td>2000</td><td>克雷数学研究所把黎曼猜想列为七个千禧年大奖难题之一。</td></tr>
+      <tr><td>2013</td><td>张益唐证明存在无穷多对间隔有界的质数，开启“孪生质数”新阶段。</td></tr>
+      <tr><td>2026</td><td>阿尔伯格与 Claude 发布 Lean 4 形式化证明；Lean/Mathlib 社区次日确认。</td></tr>
+    </tbody>
+  </table>
+
+  <h2><span class="num">A.3</span>进一步阅读</h2>
+
+  <p class="flush">如果你想继续深入，下面这些书和文章，是按“从科普到专业”的顺序排的。</p>
+
+  <ul class="clean">
+    <li><b>卢昌海《黎曼猜想漫谈》</b>：中文世界里最好的黎曼猜想科普之一，历史、人物、数学都讲得很清楚。</li>
+    <li><b>John Derbyshire, <i>Prime Obsession</i></b>：以黎曼的生平与猜想为线索，适合第一次接触解析数论的读者。</li>
+    <li><b>Marcus du Sautoy, <i>The Music of the Primes</i></b>：把质数、零点和音乐串起来的故事，气质与本书最接近。</li>
+    <li><b>H. M. Edwards, <i>Riemann's Zeta Function</i></b>：黎曼 1859 年论文的英文翻译与详细注释，是进入专业文献的经典入口。</li>
+    <li><b>E. C. Titchmarsh, <i>The Theory of the Riemann Zeta-Function</i></b>：解析数论的“圣经”级参考书，适合已经学过复分析的读者。</li>
+    <li><b>Enrico Bombieri, <i>Problems of the Millennium: The Riemann Hypothesis</i></b>：克雷研究所的官方综述，篇幅不长，视野极高。</li>
+    <li><b>Lean/Mathlib 社区公告</b>：关于 2026 年形式化验证的第一手材料，建议配合阿尔伯格的四页说明一起读。</li>
+    <li><b>《Science》2026 年 11 月 20 日、29 日报道</b>：从新闻与科学传播的角度，记录了这场证明的发布与全球复核过程。</li>
+  </ul>
+
+  <h2><span class="num">A.4</span>图片、字体与工具</h2>
+
+  <p>本书的插图，都是为这本书专门生成的，没有使用外部图片：</p>
+
+  <ul class="clean">
+    <li><b>封面与序章</b>：$\zeta(\tfrac12+it)$ 在 $t\in[0,60]$ 上的轨迹，由 mpmath 计算，Python 生成 SVG。</li>
+    <li><b>图 1.1</b>：乌拉姆螺旋上的质数分布，$61\times61$ 网格。</li>
+    <li><b>图 3.1</b>：五次单位根，正五边形与单位圆。</li>
+    <li><b>图 3.2</b>：质数幂的“频谱”示意图，谱线高度经过归一化。</li>
+    <li><b>图 4.1</b>：临界带、临界线与前几个零点，示意图，不按比例。</li>
+    <li><b>图 5.1</b>：方波的傅里叶部分和，前 1、5、25 个奇次谐波。</li>
+  </ul>
+
+  <p>正文使用<a href="https://github.com/adobe-fonts/source-han-serif">思源宋体</a>（Source Han Serif SC）与<a href="https://github.com/adobe-fonts/source-han-sans">思源黑体</a>（Source Han Sans SC），遵循 SIL Open Font License 1.1。公式由 <a href="https://katex.org/">KaTeX</a> 渲染（MIT License）。PDF 由 Chromium/Edge 打印，PyMuPDF 完成页码、书签与元数据。原始视频的链接与二维码见下。</p>
+
+  <div class="qrbox">
+    <img src="assets/qr-bilibili.png" alt="Bilibili 原视频二维码">
+    <div class="qrtext">
+      <div class="en">SOURCE VIDEO</div>
+      <p class="flush"><b>【漫士】所以，到底啥是黎曼猜想？怎么解决的？</b></p>
+      <p class="flush small">漫士沉思录 · Bilibili · BV1pB15zkET9<br>扫码或访问 bilibili.com/video/BV1pB15zkET9</p>
+    </div>
+  </div>
+
+  <h2><span class="num">A.5</span>注释</h2>
+
+  <div class="notes">
+    <p><b>序章</b>　希尔伯特的“五百年”是一句流传甚广的转述，不同版本里也有“一千年”的说法；本书沿用视频中的版本。关于 2026 年证明的公开信息，可参见阿尔伯格的四页说明、Lean/Mathlib 社区 2026 年 11 月 21 日的联合声明，以及《Science》在 11 月 20 日和 29 日的两篇报道。</p>
+    <p><b>第一章</b>　表 1.1 中的数值为常用近似；$\pi(10^{12})$ 的精确值来自公开的质数计数记录。利特尔伍德 1914 年的结果证明 $\pi(x)-\operatorname{Li}(x)$ 变号无穷多次；第一次变号的位置由 Bays 与 Hudson 在 2000 年前后定位到约 $1.398\times10^{316}$。高斯在 1792—1793 年前后开始研究质数计数，但直到 1849 年给恩克的信中才公开相关猜想。</p>
+    <p><b>第二章</b>　欧拉乘积的收敛条件是 $\Re(s)>1$；$s=1$ 是 ζ 函数的单极点，对应调和级数发散。$\zeta(s)^2$ 与约数个数、$\zeta(s)\zeta(s-1)$ 与约数和、$\zeta(s-1)/\zeta(s)$ 与欧拉函数，都是狄利克雷卷积的标准例子。梅林变换与拉普拉斯变换的互换，是黎曼 1859 年论文和现代解析数论教材里最关键的一步。</p>
+    <p><b>第三章</b>　五次单位根的筛选公式是离散傅里叶变换最简单的例子；把“求和取平均”换成“积分取平均”，就得到傅里叶逆变换。式 (3.14) 中的极限在 $\sigma>1$ 时成立；若要继续向左延拓，需要处理 ζ 的极点与零点，这正是第四章的内容。</p>
+    <p><b>第四章</b>　函数方程的完整形式与 $\xi$ 函数的定义，不同教材可能相差一个常数因子；本书采用常见的对称形式。哈代 1914 年证明临界线上有无穷多零点；塞尔伯格 1942 年给出正比例，莱文森 1974 年达到三分之一，康瑞 1989 年超过五分之二。数值验证的记录不断刷新，截至 2026 年，已知的零点数量以万亿计。</p>
+    <p><b>第五章</b>　显式公式的严格形式需要处理跳跃点与积分收敛，通常写成 $\psi(x)=\frac12(\psi(x^+)+\psi(x^-))$。蒙哥马利 1973 年的对关联猜想与 GUE 的统计一致；奥德利兹科在 1980 年代的数值工作让这一联系广为人知。希尔伯特-波利亚猜想与贝里-基廷猜想目前都没有被证明。</p>
+    <p><b>第六章</b>　表 6.1 的计数来自视频中给出的 100 万以内统计；不同统计口径可能因是否计入 2、5 而略有差异。罗宾不等式与 RH 的等价性、米尔斯常数与 RH 的关系，都是标准结果；Miller-Rabin 在 GRH 下的确定性版本通常写作“测试所有 $a\le2(\ln n)^2$”。</p>
+    <p><b>第七章</b>　关于证明思路的转述，来自视频中引用的 Claude 说明；具体技术细节应以阿尔伯格的原始说明、Lean 工程和后续公开讨论为准。2026 年夏天“67.2%”的零点占比、以及“十多兆个零点”的数值验证，均为视频中给出的说法。Lean/Mathlib 社区 2026 年 11 月 21 日的联合声明，确认了顶层命题与“无额外公理”两项关键事实。</p>
+    <p><b>尾声</b>　黎曼生于 1826 年 9 月 17 日，卒于 1866 年 7 月 20 日。1859 年的论文题为《Über die Anzahl der Primzahlen unter einer gegebenen Größe》。2026 年 11 月 20 日，阿尔伯格发布证明说明；11 月 21 日，Lean/Mathlib 社区确认形式化证明通过核验。</p>
+    <p><b>附录</b>　本书中所有“黎曼猜想已被证明”的表述，均指 2026 年 11 月阿尔伯格—Claude 的形式化证明及其社区核验；截至整理时，克雷研究所的百万美元奖金仍在评审流程中。书中的数值（如 $\pi(10^{12})$、零点高度、质数尾数统计）来自公开资料或视频讲述，已在相应位置标注。</p>
+  </div>
+
+  <h2><span class="num">A.6</span>版本</h2>
+
+  <p>本书根据原视频整理改写，保留讲述顺序、比喻与口吻，补充了公式、注释与插图，以便脱离视频独立阅读。它不是逐字稿；若你需要原话，请以视频为准。数学内容已尽量核对，但 2026 年证明的细节仍在被全球数学界消化，后续版本可能会修订。</p>
+
+  <p class="small flush">整理：2026 年 12 月　·　版本 1.0　·　仓库：github.com/JackPeng-Coder/Riemann-hypothesis</p>
+
+</section>

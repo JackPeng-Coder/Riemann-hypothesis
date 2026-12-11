@@ -1,0 +1,51 @@
+# dependencies
+node_modules/
+models/
+fonts/
+fonts_src/
+
+# intermediate renders and diagnostics
+book_draft.html
+book_rendered.html
+book_clean.html
+book_draft.pdf
+book_rendered.pdf
+book_clean.pdf
+book.html
+book_text.txt
+transcript_raw.txt
+sample_*.txt
+audio.wav
+audio.m4s
+sample180.wav
+playurl.json
+player.json
+video.json
+meta.json
+pdfcheck.txt
+pagecounts*.txt
+pageids.txt
+finalcheck*.txt
+finalaudit.txt
+dollarhits*.json
+
+# generated previews / debug images
+preview_assets*.html
+preview_assets*.png
+check_*.png
+dp*.png
+x*.png
+y*.png
+z*.png
+final*.png
+final2_*.png
+review_*.png
+audit_*.png
+appendix*.png
+part*_fixed.png
+toc_final*.png
+cover_final.png
+
+# OS
+.DS_Store
+Thumbs.db

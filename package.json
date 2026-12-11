@@ -1,0 +1,19 @@
+{
+  "name": "riemann-hypothesis",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontpkg/source-han-sans": "^2.5.0",
+    "@fontpkg/source-han-sans-sc": "^2.5.0",
+    "@retainpdf/font-source-han-serif-sc": "^2.4.0",
+    "katex": "^0.19.1"
+  }
+}
